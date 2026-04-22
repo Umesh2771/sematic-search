@@ -1,0 +1,15 @@
+sentence-transformers
+transformers
+torch
+faiss-cpu
+datasets
+pandas
+tqdm
+scikit-learn
+matplotlib
+seaborn
+fastapi
+uvicorn
+streamlit
+rank_bm25
+beir
