@@ -1,5 +1,5 @@
 # Semantic Search — Custom Embedding Model
-
+Project Demo:https://drive.google.com/file/d/1W-s1jfE72Gu__OWiAYFAc3QLN0WRoXKb/view?usp=drive_link
 ## Project Structure
 ```
 semantic-search/
